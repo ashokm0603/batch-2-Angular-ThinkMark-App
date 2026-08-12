@@ -1,0 +1,12 @@
+<h1>{{title}}</h1>
+
+<input [(ngModel)]="title" type="text" placeholder="Enter Title">
+<h3> Skills :</h3>
+
+
+<ol>
+  @for( skill of skills; track skill){
+  <li>{{skill}}</li>
+  }
+</ol>
+<app-login-page></app-login-page>

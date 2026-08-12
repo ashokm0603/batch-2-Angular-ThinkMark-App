@@ -1,0 +1,38 @@
+Directive :
+------------
+  1. component Directive
+      i. @component
+      ii.@ngModule
+      iii.@Service
+
+  2. structural Directive
+        1. *ngIf
+        2. [ngSwitch]
+        3. *for
+        4. *case
+        5. *default
+
+            or
+        1. @if()
+        2. @else()
+        3. @switch()
+        4. @for()
+        5. @case()
+        6. @default
+
+
+  3. Attribute Directive
+      i.  [ngClass]
+      ii. [ngStyle]
+
+
+pipes :
+--------
+  ->pipes are used to convert one form to another form  without modifying original data
+  Ex:
+      1.  data | uppercase   ->UpperCasePipe      ->"@angular/common"
+      2.  data | lowercase   ->LowerCasePipe      ->"@angular/common"
+      3.  data | date        ->DatePipe           ->"@angular/common"
+      4.  data | slice       ->SlicePipe           ->"@angular/common"
+      5.  data | title       ->TitleCasePipe           ->"@angular/common"
+      6.  data | decimal       ->DecimalPipe           ->"@angular/common"

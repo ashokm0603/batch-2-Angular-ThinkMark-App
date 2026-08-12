@@ -1,0 +1,8 @@
+h1{
+  text-align: center;
+  background-image: linear-gradient(red, orange, blue);
+  color: transparent;
+  -webkit-background-clip: text;
+  text-decoration: underline wavy;
+  font-style: italic;
+}

@@ -1,0 +1,12 @@
+<div class="form" action="">
+  <div class="fieldset">
+    <h1>Sign In</h1>
+    <label for="">Username</label>
+    <input class="p-2 rounded-2xl border-2 bg-amber-100" type="text" [(ngModel)]="loginDetails.username" placeholder="enter username"> <br><br>
+    <label for="">Password</label>
+    <input class="p-2 rounded-2xl border-2 bg-amber-100" type="password" [(ngModel)]="loginDetails.password" placeholder="admin@123"> <br><br>
+
+    <button type="submit" class="px-4 py-2 border-2 bg-blue-200" (click)="onLogin()">Sign In</button>
+    <button type="reset" class="px-4 py-2 border-2 bg-amber-200">Cancel</button>
+  </div>
+</div>
